@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:id="@+id/main"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    tools:context=".MainActivity">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="16dp">
+
+        <!-- 1. Product Card using FrameLayout -->
+
+
+        <FrameLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="200dp"
+
+            android:background="#E0E0E0"
+
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+
+                android:layout_width="match_parent"
+
+                android:layout_height="match_parent"
+
+                android:scaleType="centerCrop"
+
+                android:src="@android:drawable/ic_menu_gallery"
+
+                android:contentDescription="Product Image" />
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="20% OFF"
+
+                android:background="#FF0000"
+
+                android:textColor="#FFFFFF"
+
+                android:padding="8dp"
+
+                android:layout_gravity="top|end"
+
+                android:layout_margin="16dp"
+
+                android:textStyle="bold" />
+
+        </FrameLayout>
+
+        <!-- 2. Price Summary using TableLayout -->
+
+        <TableLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:stretchColumns="1"
+
+            android:layout_marginBottom="24dp">
+
+            <TableRow>
+
+                <TextView
+
+                    android:text="Item Price:"
+
+                    android:padding="8dp" />
+
+                <TextView
+
+                    android:text="$100.00"
+
+                    android:gravity="end"
+
+                    android:padding="8dp" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+
+                    android:text="Tax:"
+
+                    android:padding="8dp" />
+
+                <TextView
+
+                    android:text="$10.00"
+
+                    android:gravity="end"
+
+                    android:padding="8dp" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+
+                    android:text="Shipping:"
+
+                    android:padding="8dp" />
+
+                <TextView
+
+                    android:text="$5.00"
+
+                    android:gravity="end"
+
+                    android:padding="8dp" />
+
+            </TableRow>
+
+            <View
+
+                android:layout_height="1dp"
+
+                android:background="#000000"
+
+                android:layout_marginTop="4dp"
+
+                android:layout_marginBottom="4dp"/>
+
+            Mr A. K. CHAWDA
+
+            <TableRow>
+
+                <TextView
+
+                    android:text="Total:"
+
+                    android:textStyle="bold"
+
+                    android:padding="8dp" />
+
+                <TextView
+
+                    android:text="$115.00"
+
+                    android:textStyle="bold"
+
+                    android:gravity="end"
+
+                    android:padding="8dp" />
+
+            </TableRow>
+
+        </TableLayout>
+
+        <!-- 3. Actions using RelativeLayout -->
+
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content">
+
+            Mr A. K. CHAWDA
+
+            <Button
+
+                android:id="@+id/btnAddCart"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Add to Cart"
+
+                android:layout_alignParentStart="true" />
+
+            <Button
+
+                android:id="@+id/btnBuyNow"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Buy Now"
+
+                android:layout_alignParentEnd="true" />
+
+            <!-- 5. Delivery Estimate -->
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Estimated delivery: 3-5 business days"
+
+                android:layout_below="@id/btnAddCart"
+
+                android:layout_centerHorizontal="true"
+
+                android:layout_marginTop="16dp"
+
+                android:textColor="#757575" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</ScrollView>

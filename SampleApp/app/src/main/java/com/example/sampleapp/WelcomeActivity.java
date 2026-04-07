@@ -1,0 +1,32 @@
+package com.example.sampleapp;
+import android.content.Intent;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class WelcomeActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_welcome);
+        TextView tvWelcome = findViewById(R.id.tvWelcome);
+        Button btnLogout = findViewById(R.id.btnLogout);
+        Intent intent = getIntent();
+        if (intent != null) {
+            String username = intent.getStringExtra("USERNAME");
+            if (username != null) {
+                tvWelcome.setText("Welcome " + username);
+            }
+        }
+        btnLogout.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(WelcomeActivity.this, LoginActivity.class);
+                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                startActivity(intent);
+            }
+        });
+    }
+}
